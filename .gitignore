@@ -1,0 +1,31 @@
+.env
+.env.*
+!.env.example
+
+# Local-only configuration and secrets
+/config/local.php
+/includes/db.local.php
+/includes/mpesa.local.php
+
+# Runtime logs, temporary files, and database backups
+*.log
+*.tmp
+*.bak
+*.dump
+*.sql.gz
+/database-dumps/
+/tmp/
+/cache/
+
+# Product photos uploaded through the admin area are runtime data.
+# Keep the upload protection rules in Git.
+/uploads/products/*
+!/uploads/products/.htaccess
+!/uploads/products/.gitkeep
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
