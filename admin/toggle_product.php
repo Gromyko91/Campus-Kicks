@@ -1,0 +1,1 @@
+<?php require __DIR__.'/_guard.php';if($_SERVER['REQUEST_METHOD']!=='POST'){http_response_code(405);exit;}verifyCsrf();$id=filter_input(INPUT_POST,'id',FILTER_VALIDATE_INT);if($id){$pdo->prepare('UPDATE products SET is_active=IF(is_active=1,0,1) WHERE id=?')->execute([$id]);$_SESSION['flash']='Product visibility updated.';}header('Location: products.php');exit;

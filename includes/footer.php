@@ -1,0 +1,4 @@
+</main>
+<footer class="site-footer"><div class="footer-inner"><div><a class="footer-brand" href="index.php">Campus <b>Kicks</b></a><p>Walk the Trend, Own the Style.</p></div><div class="footer-links"><a href="index.php">Shop</a><a href="contact.php">Contact</a><a href="account.php">My account</a><a href="cart.php">Shopping cart</a></div><div class="footer-delivery">Free delivery around Maseno<br><strong>KSh 300 outside Maseno</strong></div></div><div class="copyright">© <?=date('Y')?> Campus Kicks. All rights reserved.</div></footer>
+<nav class="mobile-app-nav" aria-label="App navigation"><a href="index.php"><span>⌂</span><small>Home</small></a><a href="index.php#categories"><span>▦</span><small>Categories</small></a><a href="cart.php"><span>🛒</span><small>Cart<?php if(cartCount()): ?> (<?=cartCount()?>)<?php endif; ?></small></a><a href="<?=isLoggedIn()?'account.php':'login.php'?>"><span>♟</span><small>Account</small></a></nav>
+</body></html>
